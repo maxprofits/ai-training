@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Training Cameroon – Courses</title>
+  <meta name="theme-color" content="#0b1324" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="alternate" hreflang="fr" href="/fr">
+  <link rel="alternate" hreflang="en" href="/en">
+  <link rel="alternate" hreflang="x-default" href="/en">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0b1324;--fg:#0e1726;--card:#111a2e;--muted:#93a0b8;--text:#e6ecfa;--brand:#3b82f6;--brand-2:#22d3ee}
+    *{box-sizing:border-box} body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:linear-gradient(180deg,#0a1226 0%,#0d1630 55%,#0e1a38 100%);color:var(--text)}
+    .container{max-width:1200px;margin:0 auto;padding:0 20px} header{position:sticky;top:0;z-index:50;background:rgba(10,18,38,.55);backdrop-filter:saturate(1.2) blur(8px);border-bottom:1px solid rgba(255,255,255,.06)}
+    .nav{display:flex;justify-content:space-between;align-items:center;height:68px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800}.logo{width:38px;height:38px;border-radius:10px;background:radial-gradient(circle at 30% 30%,#3b82f6 0,#22d3ee 60%,transparent 62%)}
+    nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0} a{color:var(--text);text-decoration:none}
+    .btn{border:1px solid rgba(255,255,255,.15);padding:12px 18px;border-radius:12px} .btn.btn-primary{border:0;background:linear-gradient(90deg,#3b82f6,#22d3ee);color:#091021}
+    section{padding:64px 0} h1{font-size:clamp(32px,3.5vw,52px);margin:0 0 12px;font-weight:800} .lead{color:#93a0b8}
+    .card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:22px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    @media (max-width:920px){.grid-3{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand"><div class="logo"></div> AI Training Cameroon</div>
+      <nav class="desktop">
+        <ul>
+          <li><a href="#why">Why us</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#payment">Payment</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="btn" id="lang-switch" href="/fr" hreflang="fr" lang="fr">FR</a></li>
+        </ul>
+      </nav>
+      <button class="btn btn-primary" data-scroll="#programs">Reserve your seat</button>
+    </div>
+  </header>
+
+  <section class="container">
+    <h1>Go from zero to monetizing with AI in 30–60 days</h1>
+    <p class="lead">Results-focused AI training: AI video, avatars/VTuber, foundations & ML. Evening/weekend classes + replays.</p>
+  </section>
+
+  <section id="programs" class="container">
+    <h2>Programs</h2>
+    <div class="grid-3">
+      <div class="card"><h3>AI Video (UGC & Reels)</h3><p>From 40 000 FCFA</p></div>
+      <div class="card"><h3>AI Characters (Avatars/VTuber)</h3><p>From 80 000 FCFA</p></div>
+      <div class="card"><h3>Machine Learning & Data Science</h3><p>From 60 000 FCFA</p></div>
+    </div>
+  </section>
+
+  <section id="payment" class="container">
+    <h2>Payment & Enrollment</h2>
+    <div class="card"><p>Full payment or 2 instalments (50% + 50%). Mobile Money: Orange / MTN.</p></div>
+  </section>
+
+  <footer class="container"><small>© <span id="year"></span> AI Training Cameroon</small></footer>
+
+  <script>
+    const WHATSAPP_NUMBER='237695517054'; document.getElementById('year').textContent=new Date().getFullYear();
+    (function(){var a=document.getElementById('lang-switch');if(!a)return;var path=location.pathname;var isEN=/^\/en(\/|$)/.test(path); if(isEN){a.textContent='FR';a.href=path.replace(/^\/en/,'/fr');a.setAttribute('hreflang','fr');a.setAttribute('lang','fr');} else {a.textContent='EN';a.href=path.startsWith('/fr')?path.replace(/^\/fr/,'/en'):(path==='/'?'/en':'/en'+path);a.setAttribute('hreflang','en');a.setAttribute('lang','en');}})();
+  </script>
+</body>
+</html>

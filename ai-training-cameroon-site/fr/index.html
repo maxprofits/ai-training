@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Training Cameroon – Formations</title>
+  <meta name="theme-color" content="#0b1324" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="alternate" hreflang="fr" href="/fr">
+  <link rel="alternate" hreflang="en" href="/en">
+  <link rel="alternate" hreflang="x-default" href="/en">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0b1324;--fg:#0e1726;--card:#111a2e;--muted:#93a0b8;--text:#e6ecfa;--brand:#3b82f6;--brand-2:#22d3ee;--accent:#10b981;--danger:#ef4444;--shadow:0 20px 40px rgba(0,0,0,.35);--radius:18px;--container:1200px}
+    *{box-sizing:border-box} html,body{height:100%}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:linear-gradient(180deg,#0a1226 0%,#0d1630 55%,#0e1a38 100%);color:var(--text);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+    .container{max-width:var(--container);margin-inline:auto;padding-inline:20px}
+    header{position:sticky;top:0;z-index:50;backdrop-filter:saturate(1.2) blur(8px);background:rgba(10,18,38,.55);border-bottom:1px solid rgba(255,255,255,.06)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.3px}
+    .brand .logo{width:38px;height:38px;border-radius:10px;background:radial-gradient(circle at 30% 30%,var(--brand) 0,var(--brand-2) 60%,transparent 62%),linear-gradient(135deg,rgba(255,255,255,.2),rgba(255,255,255,0) 60%);box-shadow:0 6px 20px rgba(34,211,238,.35)}
+    nav ul{display:flex;gap:22px;list-style:none;padding:0;margin:0} nav a{color:var(--text);text-decoration:none;font-weight:500;opacity:.92} nav a:hover{opacity:1}
+    .btn{appearance:none;border:0;cursor:pointer;font-weight:600;padding:12px 18px;border-radius:12px}
+    .btn-primary{background:linear-gradient(90deg,var(--brand),var(--brand-2));color:#091021;box-shadow:0 10px 24px rgba(59,130,246,.35)}
+    .btn-outline{background:transparent;color:var(--text);border:1px solid rgba(255,255,255,.15)}
+    .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,.15);color:var(--text)}
+    .btn-whatsapp{background:linear-gradient(90deg,#25D366,#128C7E);color:#03110b;box-shadow:0 10px 24px rgba(18,140,126,.35)}
+    .hero{position:relative;overflow:hidden}
+    .hero::before{content:"";position:absolute;inset:-40% -10% auto -10%;height:80vh;min-height:420px;background:radial-gradient(60% 60% at 60% 40%,rgba(59,130,246,.28),transparent 60%),radial-gradient(50% 50% at 40% 60%,rgba(34,211,238,.23),transparent 62%);filter:blur(22px);pointer-events:none}
+    .hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:46px 46px;mask-image:linear-gradient(to bottom,rgba(0,0,0,.6),rgba(0,0,0,0));pointer-events:none}
+    .hero .wrap{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:38px;padding:84px 0}
+    h1{font-size:clamp(32px,3.5vw,52px);line-height:1.05;margin:0 0 12px;font-weight:800}
+    p.lead{font-size:clamp(16px,1.5vw,20px);color:var(--muted);margin:0 0 26px}
+    .cta{display:flex;gap:12px;flex-wrap:wrap}
+    .statbar{display:flex;gap:18px;flex-wrap:wrap;margin-top:28px}
+    section{padding:64px 0} h2{font-size:clamp(26px,2.4vw,36px);margin:0 0 22px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px} .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+    .stack{display:grid;gap:12px}
+    .card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+    .muted{color:var(--muted)}
+    .program-card .price{font-weight:800;font-size:22px;color:#d6f9ff}
+    .program-card footer{display:flex;justify-content:space-between;align-items:center;margin-top:18px}
+    .thumb{height:140px;border-radius:16px;background:#0f1a32;border:1px solid rgba(255,255,255,.08);display:grid;place-items:center;margin-bottom:12px;overflow:hidden;position:relative;box-shadow:var(--shadow)}
+    .thumb.video{background:radial-gradient(120% 100% at 10% 10%, rgba(59,130,246,.35), transparent 60%), radial-gradient(120% 100% at 90% 90%, rgba(34,211,238,.28), transparent 60%), #0f1a32}
+    .thumb.avatar{background:radial-gradient(120% 100% at 15% 20%, rgba(139,92,246,.35), transparent 60%), radial-gradient(120% 100% at 85% 80%, rgba(16,185,129,.28), transparent 60%), #0f1a32}
+    .thumb.learn{background:radial-gradient(120% 100% at 20% 20%, rgba(250,204,21,.35), transparent 60%), radial-gradient(120% 100% at 80% 80%, rgba(59,130,246,.25), transparent 60%), #0f1a32}
+    .thumb.ml{background:radial-gradient(120% 100% at 15% 25%, rgba(34,197,94,.35), transparent 60%), radial-gradient(120% 100% at 85% 75%, rgba(59,130,246,.28), transparent 60%), #0f1a32}
+    .thumb.adv{background:radial-gradient(120% 100% at 20% 20%, rgba(244,63,94,.32), transparent 60%), radial-gradient(120% 100% at 85% 80%, rgba(99,102,241,.28), transparent 60%), #0f1a32}
+    .hero-copy{position:relative;isolation:isolate;padding:24px 22px 18px;border-radius:20px;border:1px solid rgba(255,255,255,.06);background:radial-gradient(120% 120% at 8% 0%, rgba(59,130,246,.18), transparent 60%),radial-gradient(120% 120% at 92% 60%, rgba(34,211,238,.16), transparent 65%),linear-gradient(0deg, transparent, transparent)}
+    .banner{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;border:1px solid rgba(16,185,129,.35);background:rgba(16,185,129,.1);color:#b7ffdf;margin-top:14px}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+    .step{background:rgba(255,255,255,.04);border:1px dashed rgba(255,255,255,.12);border-radius:14px;padding:14px}
+    .overlay{position:fixed;inset:0;background:rgba(8,12,22,.6);opacity:0;pointer-events:none;transition:.25s ease;z-index:90}
+    .drawer{position:fixed;top:0;right:0;height:100%;width:min(460px,92vw);background:#0b1324;border-left:1px solid rgba(255,255,255,.08);transform:translateX(100%);transition:transform .3s cubic-bezier(.2,.75,.2,1);z-index:100;display:flex;flex-direction:column}
+    .drawer.open{transform:translateX(0)}.overlay.show{opacity:1;pointer-events:auto}
+    .drawer header{padding:18px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(255,255,255,.08)}
+    .drawer main{padding:18px;overflow:auto}
+    .drawer footer{padding:16px 18px;border-top:1px solid rgba(255,255,255,.08);display:flex;gap:10px}
+    .field{display:grid;gap:8px;margin:12px 0}.field label{font-size:13px;color:#b9c7e6}
+    .input,select,textarea{width:100%;padding:12px 14px;border-radius:12px;background:#0f1a32;color:var(--text);border:1px solid rgba(255,255,255,.1)} textarea{min-height:88px;resize:vertical}
+    .row{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+    .toast{position:fixed;right:14px;bottom:14px;background:#102040;border:1px solid rgba(255,255,255,.1);color:#dfe8ff;padding:12px 14px;border-radius:12px;box-shadow:var(--shadow);opacity:0;transform:translateY(10px);transition:.25s ease;z-index:120}
+    .toast.show{opacity:1;transform:translateY(0)}
+    @media (max-width: 920px){.hero .wrap{grid-template-columns:1fr}.grid-3,.grid-2{grid-template-columns:1fr}.steps{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand"><div class="logo"></div> AI Training Cameroon</div>
+      <nav class="desktop">
+        <ul>
+          <li><a href="#why">Pourquoi nous</a></li>
+          <li><a href="#programs">Programmes</a></li>
+          <li><a href="#atelier">Atelier gratuit</a></li>
+          <li><a href="#temoignages">Témoignages</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#paiement">Paiement</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="btn btn-outline" id="lang-switch" href="/en" hreflang="en" lang="en">EN</a></li>
+        </ul>
+      </nav>
+      <button class="btn btn-primary" data-scroll="#programs">Réserver sa place</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-grid"></div>
+    <div class="container wrap">
+      <div class="hero-copy">
+        <h1>Passe de zéro à monétiser avec l’IA en 30–60 jours</h1>
+        <p class="lead">Formations IA orientées résultats : <strong>vidéos IA</strong>, <strong>avatars/VTuber</strong>, <strong>fondamentaux & ML</strong>. Soirs/week-end + replays. Cohortes, projets concrets & encadrement local.</p>
+        <div class="cta">
+          <button class="btn btn-primary" data-scroll="#programs" id="cta-main">Réserver – Cohorte <span id="cohort-chip"></span></button>
+          <a class="btn btn-outline" id="cta-pdf" href="#" download>Programme PDF + cours d’essai</a>
+          <button class="btn btn-outline" id="cta-call">Appel découverte 10 min</button>
+        </div>
+        <div class="banner"><strong>Promo Bêta – <span id="beta-discount">-40%</span></strong> sur 12 places · Garantie 7 jours</div>
+        <div class="statbar">
+          <span class="pill">Cours du soir & week‑end</span>
+          <span class="pill">Paiement en 2 tranches</span>
+          <span class="pill">Monétisation réseaux sociaux</span>
+          <span class="pill">Certification incluse</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why" class="container">
+    <h2>Pourquoi choisir nos formations ?</h2>
+    <div class="grid-3">
+      <div class="card"><h3>Orientées résultats</h3><p class="muted">Projets concrets (Reels/UGC, avatars, dashboards ML) monétisables.</p></div>
+      <div class="card"><h3>Flexibilité</h3><p class="muted">Présentiel / 100% en ligne, replays.</p></div>
+      <div class="card"><h3>Encadrement local</h3><p class="muted">Formateurs basés au Cameroun, communauté d’entraide.</p></div>
+    </div>
+  </section>
+
+  <section id="programs">
+    <div class="container">
+      <h2>Programmes de Formation</h2>
+      <p class="muted">Chaque programme existe en 3 packs : <b>Essentiel</b>, <b>Pro</b>, <b>Mentorat</b>. <span class="badge">Garantie 7 jours</span></p>
+      <div class="grid-3">
+        <article class="card program-card" data-course="Création de vidéos par IA (UGC & Reels)" data-base="40000" data-pro-up="20000" data-mentorat-up="60000" data-beta="true">
+          <div class="thumb video"></div>
+          <h3>Création de vidéos par IA (UGC & Reels)</h3>
+          <p class="muted">1 mois · CapCut AI, Runway/Motion, prompts, workflows TikTok/Reels/Shorts.</p>
+          <footer><span class="price" data-price>40 000 FCFA</span><button class="btn btn-primary btn-reserver">Réserver</button></footer>
+        </article>
+        <article class="card program-card" data-course="Création de personnages IA (Avatars/VTuber)" data-base="80000" data-pro-up="30000" data-mentorat-up="70000" data-beta="true">
+          <div class="thumb avatar"></div>
+          <h3>Création de personnages IA (Avatars/VTuber)</h3>
+          <p class="muted">2 mois · Avatars IA, voix/clonage, lip‑sync, OBS/live.</p>
+          <footer><span class="price" data-price>80 000 FCFA</span><button class="btn btn-primary btn-reserver">Réserver</button></footer>
+        </article>
+        <article class="card program-card" data-course="Fondamentaux de l’IA" data-base="30000" data-pro-up="15000" data-mentorat-up="50000">
+          <div class="thumb learn"></div>
+          <h3>Fondamentaux de l’IA</h3>
+          <p class="muted">1 mois · Fondamentaux, logique IA, premiers modèles ML.</p>
+          <footer><span class="price" data-price>30 000 FCFA</span><button class="btn btn-primary btn-reserver">Réserver</button></footer>
+        </article>
+        <article class="card program-card" data-course="Machine Learning & Data Science" data-base="60000" data-pro-up="30000" data-mentorat-up="80000">
+          <div class="thumb ml"></div>
+          <h3>Machine Learning & Data Science</h3>
+          <p class="muted">3 mois · Régression, classification, évaluation.</p>
+          <footer><span class="price" data-price>60 000 FCFA</span><button class="btn btn-primary btn-reserver">Réserver</button></footer>
+        </article>
+        <article class="card program-card" data-course="IA avancée & Data Science" data-base="100000" data-pro-up="40000" data-mentorat-up="100000">
+          <div class="thumb adv"></div>
+          <h3>IA avancée & Data Science</h3>
+          <p class="muted">6 mois · Deep Learning, NLP, projets de fin d’étude.</p>
+          <footer><span class="price" data-price>100 000 FCFA</span><button class="btn btn-primary btn-reserver">Réserver</button></footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="paiement">
+    <div class="container">
+      <h2>Paiement & Inscription</h2>
+      <div class="grid-3">
+        <div class="card"><h3>Options</h3><ul class="stack" style="margin:0;padding-left:18px"><li>Comptant (recommandé) – dépôt Mobile Money</li><li>Orange Money / MTN</li><li>2 tranches (50% + 50%)</li></ul></div>
+        <div class="card"><h3>Comment procéder ?</h3><p class="muted">Cliquez sur <b>Réserver</b>, choisissez le pack et validez : la réservation arrive sur notre WhatsApp.</p></div>
+        <div class="card"><h3>Contact</h3><p class="muted">WhatsApp : <b>+237 695 517 054</b><br/>Bafoussam · Cameroun</p></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site"><div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><small>© <span id="year"></span> AI Training Cameroon</small><small>FR · EN</small></div></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="drawer">
+    <header><strong>Finaliser votre inscription</strong><button class="close" id="drawerClose">✕</button></header>
+    <main>
+      <form id="orderForm">
+        <div class="field"><label>Programme</label><input class="input" id="f-program" readonly></div>
+        <div class="row">
+          <div class="field"><label>Pack</label><select id="f-pack"><option>Essentiel</option><option>Pro</option><option>Mentorat</option></select></div>
+          <div class="field"><label>Montant</label><input class="input" id="f-prix" readonly></div>
+        </div>
+        <div class="row">
+          <div class="field"><label>Plan</label><select id="f-plan"><option>Comptant</option><option>2 tranches</option></select></div>
+          <div class="field"><label>Date de cohorte</label><input class="input" id="f-cohorte" readonly></div>
+        </div>
+        <div class="field"><label>Nom & Prénom</label><input required class="input" id="f-nom" placeholder="Ex. Paul N."></div>
+        <div class="row">
+          <div class="field"><label>Numéro WhatsApp</label><input required class="input" id="f-whatsapp" placeholder="Ex. +2376…"></div>
+          <div class="field"><label>Ville</label><input class="input" id="f-ville" placeholder="Ex. Bafoussam"></div>
+        </div>
+        <div class="field"><label>Mode de paiement</label><select id="f-mode"><option>Comptant</option><option>Orange Money</option><option>MTN Mobile Money</option></select></div>
+        <div class="field"><label>Notes</label><textarea id="f-notes" placeholder="Précisions utiles…"></textarea></div>
+      </form>
+    </main>
+    <footer><button type="button" class="btn btn-whatsapp" id="sendWA">Envoyer sur WhatsApp</button><button class="btn btn-ghost" id="drawerCancel">Annuler</button></footer>
+  </aside>
+
+  <div class="toast" id="toast">Lien WhatsApp ouvert dans un nouvel onglet.</div>
+
+  <script>
+    const COHORT_ISO_DATE = '2025-09-02';
+    const WHATSAPP_NUMBER = '237695517054';
+    const PROGRAM_PDF_HREF = '#';
+    const BETA_ACTIVE=true, BETA_DISCOUNT=0.40;
+    const fmtPrice = (x)=> new Intl.NumberFormat('fr-FR').format(Math.round(x)) + ' FCFA';
+    const fmtDate  = (iso)=> new Date(iso+'T12:00:00').toLocaleDateString('fr-FR',{day:'numeric',month:'short',year:'numeric'}).replace('.', '');
+    const qs = (s, el=document)=> el.querySelector(s); const qsa=(s, el=document)=>[...el.querySelectorAll(s)];
+    qsa('[data-scroll]').forEach(btn=>btn.addEventListener('click', e=>{const id=btn.getAttribute('data-scroll');const el=qs(id);if(el){e.preventDefault();window.scrollTo({top:el.offsetTop-60,behavior:'smooth'});}}));
+    const cohortText=fmtDate(COHORT_ISO_DATE); qs('#cohort-chip').textContent=cohortText; qs('#f-cohorte').value=cohortText; qs('#year').textContent = new Date().getFullYear(); qs('#cta-pdf').href = PROGRAM_PDF_HREF; qs('#beta-discount').textContent='-'+Math.round(BETA_DISCOUNT*100)+'%';
+    (function(){var a=document.getElementById('lang-switch');if(!a)return;var path=location.pathname;var isEN=/^\/en(\/|$)/.test(path); if(isEN){a.textContent='FR';a.href=path.replace(/^\/en/,'/fr');a.setAttribute('hreflang','fr');a.setAttribute('lang','fr');} else {a.textContent='EN';a.href=path.startsWith('/fr')?path.replace(/^\/fr/,'/en'):(path==='/'?'/en':'/en'+path);a.setAttribute('hreflang','en');a.setAttribute('lang','en');}})();
+    function recomputePrices(){const pack=qs('#packSelect')?qs('#packSelect').value:'essentiel'; qsa('.program-card').forEach(card=>{const base=+card.dataset.base; const upPro=+(card.dataset.proUp||0); const upMentor=+(card.dataset.mentoratUp||0); let price=base; if(pack==='pro') price+=upPro; if(pack==='mentorat') price+=upMentor; if(BETA_ACTIVE && card.dataset.beta==='true') price*= (1-BETA_DISCOUNT); qs('[data-price]', card).textContent=fmtPrice(price); card.dataset.currentPrice=String(Math.round(price));});}
+    recomputePrices();
+    const overlay=qs('#overlay'), drawer=qs('#drawer'), toast=qs('#toast');
+    function openDrawer(data){qs('#f-program').value=data.course;qs('#f-pack').value=(data.pack||'Essentiel');qs('#f-prix').value=fmtPrice(+data.price);drawer.classList.add('open');overlay.classList.add('show');document.body.style.overflow='hidden';}
+    function closeDrawer(){drawer.classList.remove('open');overlay.classList.remove('show');document.body.style.overflow='';}
+    qsa('.btn-reserver').forEach(btn=>btn.addEventListener('click', ()=>{const card=btn.closest('.program-card');openDrawer({course:card.dataset.course, price:card.dataset.currentPrice||card.dataset.base});}));
+    qs('#drawerClose').onclick=closeDrawer; qs('#drawerCancel').onclick=closeDrawer; overlay.addEventListener('click', closeDrawer);
+    function openWhatsApp(prefilled){if(!/^\d{9,15}$/.test(WHATSAPP_NUMBER)){alert('Config WHATSAPP_NUMBER invalide');return false;} const url1=`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(prefilled)}`; const url2=`https://api.whatsapp.com/send?phone=${WHATSAPP_NUMBER}&text=${encodeURIComponent(prefilled)}`; let opened=false; try{const w=window.open(url1,'_blank');opened=!!w;}catch(e){} if(!opened){try{window.location.href=url1;opened=true;}catch(e){}} if(!opened){window.location.href=url2;} toast.classList.add('show'); setTimeout(()=>toast.classList.remove('show'), 3200); return true;}
+    qs('#sendWA').addEventListener('click', ()=>{const v=(id)=>qs(id).value.trim(); if(!v('#f-nom')||!v('#f-whatsapp')){alert('Nom et WhatsApp requis.');return;} const msg = `Nouvelle réservation – ${v('#f-program')}\nMontant: ${v('#f-prix')}\nPack: ${qs('#f-pack').value}\nPlan: ${qs('#f-plan').value}\nCohorte: ${v('#f-cohorte')}\nNom: ${v('#f-nom')}\nWhatsApp: ${v('#f-whatsapp')}\nVille: ${v('#f-ville')||'-'}\nPaiement: ${qs('#f-mode').value}\nNotes: ${v('#f-notes')||'-'}\nSource: Site`; openWhatsApp(msg)&&closeDrawer();});
+  </script>
+</body>
+</html>
